@@ -110,30 +110,6 @@ Example:
 
 *Note: Replace the image path with your actual dashboard screenshot.*
 
-## 📁 Repository Structure
-
-```text
-Insurance-Analytics/
-│
-├── Dataset/
-│   └── insurance_data.csv
-│
-├── SQL/
-│   └── insurance_analysis.sql
-│
-├── PowerBI/
-│   └── Insurance_Analytics_Dashboard.pbix
-│
-├── Excel/
-│   └── insurance_data_cleaned.xlsx
-│
-├── images/
-│   └── insurance-dashboard.png
-│
-└── README.md
-```
-
-*Update the folder and file names according to your actual repository structure.*
 
 ## 🚀 Skills Demonstrated
 
